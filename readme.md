@@ -23,6 +23,7 @@ some no longer work in recent versions of X-Plane.
 - [X-dispatch](https://github.com/lyestarzalt/x-dispatch)
 - [OwO! FlightAssistant](https://github.com/Tommy131/OwO-FlightAssistant)
 - [XFast Manager](https://github.com/CCA3370/XFast-Manager)
+- [X-Plane Flight Ideas](https://github.com/wanax2/xplane-flight-ideas)
 
 
 # Add-Ons
